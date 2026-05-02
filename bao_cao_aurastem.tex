@@ -1,0 +1,169 @@
+\documentclass[12pt, a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage{geometry}
+\geometry{a4paper, left=2.5cm, right=2.5cm, top=2.5cm, bottom=2.5cm}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{amsmath}
+
+\begin{document}
+
+% --- TRANG BÌA ---
+\begin{titlepage}
+    \centering
+    \vspace*{1.5cm}
+    
+    {\Large \textbf{CUỘC THI AI IN BUSINESS SEASON 3 - BẢNG A}}\\[1.5cm]
+    
+    {\huge \textbf{BÁO CÁO VÒNG 1}}\\[0.5cm]
+    {\large Chủ đề: Ứng dụng Trí tuệ Nhân tạo trong Liên ngành}\\[2.5cm]
+    
+    {\Huge \textbf{AuraSTEM}}\\[0.8cm]
+    {\Large Trợ lý AI Khai phóng Tư duy Trực quan Khoa học\\và Mô phỏng Thực tế Ảo}\\[3cm]
+    
+    \begin{table}[h]
+        \centering
+        \large
+        \renewcommand{\arraystretch}{1.5} 
+        \begin{tabular}{ll}
+            \textbf{Nhóm:} & \textbf{HTL} \\
+            \textbf{Thành viên:} & Lê Hồng Thạch - Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM \\
+            & Phan Nguyễn Gia Huy - Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM \\
+            & Hoàng Công Lý - Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM \\
+        \end{tabular}
+    \end{table}
+    
+    \vfill
+    {\large \textbf{Ngày 24 tháng 04 năm 2026}}
+\end{titlepage}
+\newpage
+
+% --- NỘI DUNG ---
+\section*{Mở đầu}
+Trí tuệ nhân tạo (AI) đang trở thành lực lượng biến đổi trong hầu hết các lĩnh vực, từ giáo dục, y tế, pháp luật đến kinh doanh. Nhận thức được tiềm năng to lớn này, nhóm chúng tôi đề xuất AuraSTEM - một nền tảng AI kết hợp Computer Vision và Đồ họa 3D để cách mạng hóa cách học tập STEM tại Việt Nam.
+
+AuraSTEM giải quyết một vấn đề thực tiễn cấp bách: hàng triệu học sinh đang vật lộn với những phương trình khô khan mà họ không thể hình dung, dẫn tới hệ quả là "học chay, thi vẹt". Nền tảng sẽ biến mỗi chiếc điện thoại thành một phòng thí nghiệm bỏ túi, ảo hóa các phòng lab đắt đỏ, và dân chủ hóa giáo dục STEM cho hàng triệu học sinh.
+
+\textbf{Điểm cốt lõi:} AuraSTEM không tự sinh nội dung. Toàn bộ kiến thức, mô hình 3D và thông tin trả về đều được truy xuất từ kho dữ liệu đã được kiểm duyệt bởi chuyên gia giáo dục đảm bảo tính chính xác và an toàn cho người học.
+
+\section*{Bối cảnh và Vấn đề}
+\subsection*{Thực trạng giáo dục STEM tại Việt Nam}
+Theo báo cáo của Diễn đàn Kinh tế Thế giới (WEF), hơn 75\% các công việc mới trong thập kỷ tới yêu cầu nền tảng kỹ năng STEM. Tại Việt Nam, Bộ GD\&ĐT đang quyết liệt thúc đẩy STEM vào chương trình phổ thông mới nhưng quá trình chuyển đổi vấp phải một rào cản cốt lõi: tình trạng "học chay, thi vẹt".
+
+\subsection*{Nỗi đau chính (Pain Points)}
+\begin{itemize}[noitemsep]
+    \item \textbf{Thiếu cơ sở vật chất:} Phần lớn trường công lập thiếu phòng thí nghiệm đạt chuẩn. Học sinh không quan sát được phản ứng hóa học hay hiện tượng vật lý trong không gian 3 chiều, dẫn tới sợ hãi và mất động lực.
+    \item \textbf{Ứng dụng hiện tại không hiệu quả:} Photomath, Mathway tích hợp AI nhưng chỉ cung cấp lời giải ăn liền, triệt tiêu tư duy phản biện và không giúp học sinh hiểu bản chất vật lý-hóa học đằng sau công thức.
+    \item \textbf{Chi phí VR giáo dục quốc tế quá cao:} Bộ kit của MEL Science dao động 6-8 triệu VND, vượt xa khả năng chi trả của hầu hết gia đình và trường công lập Việt Nam.
+    \item \textbf{Thiếu động lực học tập:} Khảo sát sơ bộ của nhóm trên 100 học sinh THPT tại TP.HCM cho thấy 78\% cảm thấy sợ và mất động lực với Hóa Hữu cơ vì "không thể tưởng tượng hình thù của các phân tử".
+\end{itemize}
+
+\section*{Giải pháp đề xuất: Nền tảng AuraSTEM}
+\subsection*{AuraSTEM là gì?}
+AuraSTEM là ứng dụng di động thông minh kết hợp Computer Vision và Đồ họa 3D để chuyển đổi tức thì các văn bản hàn lâm thành trải nghiệm thị giác sống động.
+
+\textbf{Cách hoạt động:}
+\begin{enumerate}[noitemsep]
+    \item Học sinh hướng camera quét phương trình hóa học hoặc định lý vật lý trong sách.
+    \item AI nhận diện công thức và lập tức hiển thị mô hình 3D của các phân tử, mô phỏng quá trình đứt gãy và hình thành liên kết ngay trên màn hình.
+    \item Học sinh xoay, phóng to, tương tác với mô hình – biến việc học từ thụ động sang chủ động khám phá.
+\end{enumerate}
+
+\subsection*{Tính liên ngành đột phá}
+AuraSTEM là sự giao thoa của ba lĩnh vực:
+\begin{table}[h!]
+    \centering
+    \begin{tabularx}{\textwidth}{|l|X|}
+    \hline
+    \textbf{Lĩnh vực} & \textbf{Đóng góp vào AuraSTEM} \\
+    \hline
+    Sư phạm \& Tâm lý học & Chuyển đổi tư duy từ lô-gic số sang tư duy hình ảnh (visual thinking) \\
+    \hline
+    Khoa học ứng dụng & Mô phỏng chính xác các hiện tượng hóa-lý theo chuẩn khoa học \\
+    \hline
+    Công nghệ & Hệ thống mở rộng được (scalable), triển khai rộng rãi trên mobile \\
+    \hline
+    \end{tabularx}
+\end{table}
+
+Triết lý thiết kế bám sát nguyên lý "Gamification" (Game hóa) trong giáo dục. Thay vì tiếp thu thụ động, học sinh được đặt vào trung tâm của trải nghiệm tương tác, nơi các thông số khô khan được biến thành các biến số có thể điều chỉnh trực quan như trong một trò chơi. Ví dụ: khi AI nhận diện bài toán con lắc lò xo, nó không đưa ra công thức khô khan mà hiển thị đồ thị năng lượng dao động theo thời gian thực, cho phép học sinh tự tay thay đổi khối lượng và độ cứng để xem biên độ dao động thay đổi thế nào trên thực tế.
+
+\section*{Kiến trúc Hệ thống và Ứng dụng Công nghệ AI}
+\subsection*{Luồng xử lý dữ liệu (Data Pipeline)}
+Hình 1 mô tả luồng xử lý từ ảnh đầu vào đến kết quả hiển thị 3D.
+
+\begin{center}
+    \includegraphics[width=1\textwidth]{pipeline.png}
+    \textit{[Hình 1: Data Pipeline của AuraSTEM - mọi nội dung đều xuất phát từ kho dữ liệu kiểm duyệt, không sinh tự do]}
+\end{center}
+(this is the detail of the pipeline: 
+camera input -> OCR & formula Parse -> Knowledge Graph(NLP) -> 3D render (webGL) -> user interface)
+
+\subsection*{Các mô hình AI cốt lõi}
+\begin{itemize}
+    \item \textbf{Computer Vision (OCR):} Fine-tune YOLO v8 kết hợp Tesseract/Mathpix API để nhận diện chữ viết tay và công thức khoa học phức tạp với độ chính xác mục tiêu $\ge 95\%$.
+    \item \textbf{Knowledge Graph (NLP) - Truy xuất có kiểm soát:} Hệ thống AI được thiết kế để chỉ trích xuất thông tin từ các nguồn dữ liệu học thuật đáng tin cậy, đã được hội đồng chuyên môn giáo dục thẩm định (như sách giáo khoa, tài liệu chuẩn của Bộ GD\&ĐT). Chẳng hạn, khi AI đọc được $\text{H}_{2}\text{SO}_{4}$, nó mới tiến hành tra cứu trong đồ thị tri thức để lấy các dữ kiện chuẩn xác về: cấu trúc hình học, nhiệt độ sôi, video mô phỏng phản ứng. Không có bước sinh văn bản tự do (no free-form generation) - toàn bộ câu trả lời đều là dữ liệu có cấu trúc từ CSDL chuyên gia.
+    \item \textbf{3D Rendering Real-time:} Kết xuất đồ họa 3D tức thì qua WebGL / Three.js trực tiếp trên trình duyệt di động, không cần cài đặt thêm.
+\end{itemize}
+
+Không giống các LLM tổng quát, AuraSTEM không tự sinh nội dung học thuật. Mọi mô hình 3D, dữ kiện hóa-lý và lời giải thích đều được lấy từ kho dữ liệu do chuyên gia giáo dục biên soạn và kiểm duyệt. Cơ chế này loại bỏ rủi ro thông tin sai lệch (hallucination) - vấn đề thường gặp ở các AI sinh ngôn ngữ.
+
+\section*{Mockup giao diện}
+Hình 2 minh họa màn hình chính của AuraSTEM: người dùng quét công thức Hóa học và nhận kết quả mô hình phân tử 3D tương tác.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.45\textwidth]{demo.jpg}
+    
+    \vspace{0.3cm} 
+    \textit{[Hình 2: Mockup giao diện AuraSTEM: quét công thức Axit Sulfuric ($H_2SO_4$) và nhận mô hình phân tử 3D]}
+\end{figure}
+(i will build demo soon)
+
+\section*{Tác động Xã hội và Kinh tế}
+\subsection*{Tác động Xã hội}
+\begin{itemize}[noitemsep]
+    \item \textbf{Cấp quyền truy cập:} Học sinh vùng nông thôn, thiếu phòng lab, tiếp cận phương pháp giáo dục trực quan chuẩn quốc tế với chi phí chỉ bằng $<2\%$ so với bộ VR nhập khẩu.
+    \item \textbf{Phát triển tư duy khoa học:} Khuyến khích khám phá chủ động, nuôi dưỡng niềm đam mê nghiên cứu thực thụ.
+    \item \textbf{Đào tạo nhân lực:} Đóng góp vào đào tạo lực lượng kỹ thuật chất lượng cao phục vụ chiến lược chuyển đổi số quốc gia.
+\end{itemize}
+
+\subsection*{Mô hình Kinh doanh}
+\begin{table}[h!]
+    \centering
+    \begin{tabularx}{\textwidth}{|l|X|l|}
+    \hline
+    \textbf{Phân khúc} & \textbf{Giá trị cung cấp} & \textbf{Doanh thu} \\
+    \hline
+    B2C Freemium & Quét công thức + xem mô hình 3D tĩnh miễn phí; mở khóa phòng lab tương tác với gói Premium & $\sim$50-100k VND/tháng \\
+    \hline
+    B2B Trường học & Cấp quyền SaaS cho giáo viên dùng làm công cụ giảng dạy & Gói trường theo năm \\
+    \hline
+    B2G Nhà nước & Tích hợp vào chương trình GDPT mới & Hợp đồng chính phủ \\
+    \hline
+    \end{tabularx}
+\end{table}
+
+\section*{Tiềm năng Phát triển}
+\begin{itemize}[noitemsep]
+    \item \textbf{Mở rộng nội dung:} Từ Hóa Hữu cơ/Vật lý sang Sinh học (tế bào, DNA), Toán (hình học không gian), Địa lý (địa tầng 3D).
+    \item \textbf{Cá nhân hóa học tập:} Hệ thống phân tích lỗi sai của học sinh để gợi ý nội dung phù hợp từ kho dữ liệu kiểm duyệt - không sinh nội dung mới tùy tiện.
+    \item \textbf{Lộ trình mở rộng thực tế:} Giai đoạn đầu, dự án sẽ được triển khai thử nghiệm (Pilot) tại một số trường THPT và Đại học trọng điểm để thu thập phản hồi và tối ưu hệ thống. Sau khi hoàn thiện và đánh giá tính hiệu quả, AuraSTEM mới được nhân rộng áp dụng trên phạm vi toàn quốc, đặc biệt hướng tới các vùng miền thiếu thốn cơ sở vật chất phòng thí nghiệm.
+    \item \textbf{Cộng đồng giáo viên:} Cho phép giáo viên đóng góp và kiểm duyệt bài toán mới, xây dựng thư viện 3D mở nhưng có quản trị chặt chẽ.
+\end{itemize}
+
+\section*{Kết luận}
+AuraSTEM không chỉ là một ứng dụng công nghệ mà là một phong trào dân chủ hóa giáo dục STEM. Bằng cách kết hợp Computer Vision, Knowledge Graph có kiểm soát và 3D Visualization, chúng tôi biến từng chiếc điện thoại thành một phòng thí nghiệm đầy đủ công năng - không sinh nội dung bừa bãi, chỉ truy xuất kiến thức đã được kiểm định. 
+
+Ý tưởng có tính khả thi cao, giá trị ứng dụng rõ ràng, và thể hiện tư duy đổi mới sáng tạo trên nền tảng công nghệ AI.  cam kết phát triển AuraSTEM thành sản phẩm thực tế, phục vụ hàng triệu học sinh Việt Nam.
+
+\begin{center}
+    \textit{"Khai phóng tư duy khoa học - Mở cửa tương lai STEM"}
+\end{center}
+
+\end{document}
