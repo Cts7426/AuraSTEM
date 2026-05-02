@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 import { chatWithOllama, checkOllamaStatus } from '../services/ollamaService'
 import CameraModal from '../components/CameraModal'
-import { Send, Bot, User, Wifi, WifiOff, FlaskConical, Atom, Zap, BookOpen, Camera } from 'lucide-react'
+import { Send, Bot, User, Wifi, WifiOff, FlaskConical, Atom, Zap, BookOpen, Camera, AlertTriangle, Microscope, Dna, Ruler } from 'lucide-react'
 import './Dashboard.css'
 
 export default function Dashboard() {
@@ -63,7 +63,7 @@ export default function Dashboard() {
         const updated = [...prev]
         updated[updated.length - 1] = {
           role: 'assistant',
-          content: `⚠️ Lỗi kết nối: ${err.message}\n\nHãy đảm bảo Ollama đang chạy với lệnh:\n\`ollama serve\``,
+          content: `[LOI] Loi ket noi: ${err.message}\n\nHay dam bao Ollama dang chay voi lenh:\n\`ollama serve\``,
           loading: false,
           error: true
         }
@@ -97,7 +97,7 @@ export default function Dashboard() {
             className="view-3d-tag"
             onClick={() => handleView3D(match[1])}
           >
-            🔬 Xem mô hình 3D: {match[1]}
+            <Microscope size={14} className="inline" /> Xem mo hinh 3D: {match[1]}
           </button>
         )
       }
@@ -106,10 +106,10 @@ export default function Dashboard() {
   }
 
   const quickActions = [
-    { icon: '⚗️', label: 'Hóa học', prompt: 'Giải thích về cấu trúc phân tử nước H2O' },
-    { icon: '⚡', label: 'Vật lý', prompt: 'Giải thích định luật bảo toàn năng lượng' },
-    { icon: '🧬', label: 'Sinh học', prompt: 'Giải thích cấu trúc DNA' },
-    { icon: '📐', label: 'Toán học', prompt: 'Giải thích định lý Pytago' },
+    { icon: <FlaskConical size={20} />, label: 'Hoa hoc', prompt: 'Giai thich ve cau truc phan tu nuoc H2O' },
+    { icon: <Zap size={20} />, label: 'Vat ly', prompt: 'Giai thich dinh luat bao toan nang luong' },
+    { icon: <Dna size={20} />, label: 'Sinh hoc', prompt: 'Giai thich cau truc DNA' },
+    { icon: <Ruler size={20} />, label: 'Toan hoc', prompt: 'Giai thich dinh ly Pytago' },
   ]
 
   const exampleFormulas = [
@@ -178,8 +178,8 @@ export default function Dashboard() {
           <div className="chat-messages">
             {messages.length === 0 ? (
               <div className="chat-welcome">
-                <div className="chat-welcome-icon">🔬</div>
-                <h3>Xin chào, {user?.displayName || 'bạn'}! 👋</h3>
+                <div className="chat-welcome-icon"><Microscope size={48} /></div>
+                <h3>Xin chao, {user?.displayName || 'ban'}!</h3>
                 <p>
                   Mình là AuraSTEM — trợ lý AI chuyên về STEM.
                   Hãy hỏi mình bất kỳ câu hỏi nào về Hóa học, Vật lý, Sinh học hoặc Toán học!
@@ -200,7 +200,7 @@ export default function Dashboard() {
               messages.map((msg, i) => (
                 <div key={i} className={`message ${msg.role}`}>
                   <div className="message-avatar">
-                    {msg.role === 'user' ? '👤' : '🤖'}
+                    {msg.role === 'user' ? <User size={16} /> : <Bot size={16} />}
                   </div>
                   <div className="message-content">
                     {msg.loading ? (

@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, useNavigate, useLocation } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
-import { LogOut, FlaskConical, MessageSquare, Home } from 'lucide-react'
+import { LogOut, FlaskConical, MessageSquare, Home, Microscope } from 'lucide-react'
 import './Navbar.css'
 
 export default function Navbar() {
@@ -34,7 +34,7 @@ export default function Navbar() {
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="navbar-inner">
         <Link to="/" className="navbar-brand">
-          <div className="brand-icon">🔬</div>
+          <div className="brand-icon"><Microscope size={20} /></div>
           <span>AuraSTEM</span>
         </Link>
 

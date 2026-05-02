@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { getAllMolecules, findMolecule, getCategories, searchMolecules } from '../services/knowledgeService'
 import MoleculeViewer from '../three/MoleculeViewer'
-import { FlaskConical, Search, RotateCcw } from 'lucide-react'
+import { FlaskConical, Search, RotateCcw, Microscope, MousePointer } from 'lucide-react'
 import './Lab.css'
 
 export default function Lab() {
@@ -90,12 +90,12 @@ export default function Lab() {
                 </div>
                 <MoleculeViewer molecule={selectedMolecule} />
                 <div className="viewer-controls-hint">
-                  🖱️ Kéo để xoay · Cuộn để zoom · Shift+kéo để di chuyển
+                  <MousePointer size={14} className="inline" /> Keo de xoay / Cuon de zoom / Shift+keo de di chuyen
                 </div>
               </>
             ) : (
               <div className="viewer-empty">
-                <div className="viewer-empty-icon">🔬</div>
+                <div className="viewer-empty-icon"><Microscope size={48} /></div>
                 <h3>Chọn một phân tử để xem</h3>
                 <p>Chọn phân tử từ danh sách bên trái hoặc tìm kiếm công thức hóa học</p>
               </div>

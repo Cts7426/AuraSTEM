@@ -2,7 +2,7 @@ import { useState, useRef, useEffect, useCallback } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { captureFromCamera, extractFormulasFromText } from '../services/ocrService'
 import { findMolecule } from '../services/knowledgeService'
-import { X, Camera, Upload, Zap, Box, Brain, RotateCcw, ScanLine } from 'lucide-react'
+import { X, Camera, Upload, Zap, Box, Brain, RotateCcw, ScanLine, AlertTriangle, Search, FolderOpen } from 'lucide-react'
 import './CameraModal.css'
 
 export default function CameraModal({ isOpen, onClose, onAskAI }) {
@@ -261,7 +261,7 @@ export default function CameraModal({ isOpen, onClose, onAskAI }) {
                   </>
                 ) : (
                   <div className="camera-preview-placeholder">
-                    <div className="placeholder-icon">📷</div>
+                    <div className="placeholder-icon"><Camera size={36} /></div>
                     <p>{error || 'Đang khởi động camera...'}</p>
                   </div>
                 )}
@@ -322,7 +322,7 @@ export default function CameraModal({ isOpen, onClose, onAskAI }) {
                   onDragLeave={handleDragLeave}
                   onDrop={handleDrop}
                 >
-                  <div className="upload-icon">📁</div>
+                  <div className="upload-icon"><FolderOpen size={36} /></div>
                   <div className="upload-text">
                     Kéo thả ảnh vào đây hoặc click để chọn
                   </div>
@@ -402,7 +402,7 @@ export default function CameraModal({ isOpen, onClose, onAskAI }) {
           {/* Error */}
           {error && tab !== 'camera' && (
             <div className="no-results">
-              <div className="no-results-icon">⚠️</div>
+              <div className="no-results-icon"><AlertTriangle size={28} /></div>
               <p>{error}</p>
             </div>
           )}
@@ -450,7 +450,7 @@ export default function CameraModal({ isOpen, onClose, onAskAI }) {
           {/* No results after processing */}
           {results.length === 0 && !processing && (capturedImage || uploadedImage) && (
             <div className="no-results">
-              <div className="no-results-icon">🔍</div>
+              <div className="no-results-icon"><Search size={28} /></div>
               <p>Không tìm thấy công thức. Hãy thử nhập thủ công ở trên.</p>
             </div>
           )}

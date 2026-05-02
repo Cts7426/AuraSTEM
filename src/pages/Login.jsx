@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
-import { Mail, Lock, User, Eye, EyeOff } from 'lucide-react'
+import { Mail, Lock, User, Eye, EyeOff, Microscope } from 'lucide-react'
 import './Login.css'
 
 export default function Login() {
@@ -60,7 +60,7 @@ export default function Login() {
     <div className="login-page">
       <div className="login-card">
         <div className="login-header">
-          <div className="login-icon">🔬</div>
+          <div className="login-icon"><Microscope size={32} /></div>
           <h1>{isRegister ? 'Tạo tài khoản' : 'Đăng nhập'}</h1>
           <p>
             {isRegister

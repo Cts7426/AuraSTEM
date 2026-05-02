@@ -6,9 +6,9 @@ export default function ProtectedRoute({ children }) {
 
   if (loading) {
     return (
-      <div className="page-loading">
+      <div className="flex items-center justify-center min-h-screen flex-col gap-6">
         <div className="spinner spinner-lg"></div>
-        <p style={{ color: 'var(--text-secondary)' }}>Đang tải...</p>
+        <p className="text-[var(--text-secondary)]">Dang tai...</p>
       </div>
     )
   }
